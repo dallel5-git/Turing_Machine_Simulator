@@ -1,6 +1,6 @@
-# Simulateur de Machine de Turing
+# Turing Machine Simulator
 
-Un simulateur interactif, léger et visuel pour apprendre le fonctionnement théorique des machines de Turing. 
+An interactive, lightweight, and visual simulator designed to learn the theoretical mechanics of Turing machines.
 
 
 
@@ -9,22 +9,19 @@ Un simulateur interactif, léger et visuel pour apprendre le fonctionnement thé
 
 <img width="1353" height="576" alt="image" src="https://github.com/user-attachments/assets/4a2a6e80-a3c4-4a72-82a6-6b16ebf1897d" />
 
+## 🚀 Live Demo
+You can test the simulator directly here: **[Try it live](https://dallel5-git.github.io/Turing_simulator/)** *(make sure GitHub Pages is enabled in Settings → Pages)*.
 
+## ✨ Features
+* **Intuitive Interface:** Real-time visualization of the tape and read/write head.
+* **Built-in Examples:** Includes classic algorithms (binary increment, unary addition, etc.).
+* **Editable Transition Table:** Create, modify, and test your own state transition rules.
+* **Auto-Run Mode:** Adjust execution speed or step through instructions one at a time.
 
-## 🚀 Accès rapide
-Vous pouvez tester le simulateur directement ici : **[Lien vers votre page GitHub Pages]**
+## 🛠️ Usage
+1. Load a preset example from the dropdown menu.
+2. Click **Run** for continuous execution or use **Step** mode.
+3. Edit the transition table to experiment with your own custom rules.
 
-## Fonctionnalités
-* **Interface intuitive** : Visualisation en temps réel de la tête de lecture et du ruban.
-* **Exemples intégrés** : Inclut des algorithmes classiques (Incrémentation binaire, Addition unaire, etc.).
-* **Table de transitions modifiable** : Créez et testez vos propres programmes.
-* **Mode "Exécution automatique"** : Contrôlez la vitesse de lecture.
-
-## Utilisation
-1. Chargez un exemple depuis le menu déroulant.
-2. Cliquez sur "Exécuter" ou utilisez le mode "Pas à pas".
-3. Modifiez la table de transitions pour créer vos propres règles.
-
-## Licence
-Ce projet est open-source sous licence [MIT](LICENSE).
-
+## 📄 License
+This project is open-source under the **MIT License**.
