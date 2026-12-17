@@ -10,7 +10,7 @@ An interactive, lightweight, and visual simulator designed to learn the theoreti
 <img width="1353" height="576" alt="image" src="https://github.com/user-attachments/assets/4a2a6e80-a3c4-4a72-82a6-6b16ebf1897d" />
 
 ## 🚀 Live Demo
-You can test the simulator directly here: **[Try it live](https://dallel5-git.github.io/Turing_simulator/)** *(make sure GitHub Pages is enabled in Settings → Pages)*.
+You can test the simulator directly here: **[Try it live]([https://dallel5-git.github.io/Turing_simulator/](https://dallel5-git.github.io/Turing_Machine_Simulator/))** *(make sure GitHub Pages is enabled in Settings → Pages)*.
 
 ## ✨ Features
 * **Intuitive Interface:** Real-time visualization of the tape and read/write head.
